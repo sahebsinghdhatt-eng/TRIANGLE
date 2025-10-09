@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange Triangle</title>
+    <style>
+    body {
+    background: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* horizontal center */
+    justify-content: center; /* vertical center if you want */
+    height: 100vh;
+    margin: 0;
+  }
+    #trianglea {
+    width: 0;
+    height: 0;
+    border-left: 100px solid transparent;
+    border-right: 100px solid transparent;
+    border-bottom: 200px solid orange;
+    background: none;
+    border-top: none;
+    }  
+  p {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+    color: #333;
+  }
+    button {
+    text-align: center;
+    width: 200px;
+    height: 80px;
+    font-size: 18px;
+    margin-top: 20px;
+    color: #333;
+  }
+  .p {
+    text-align: center;
+    margin-right: 20px;
+  }
+</style>
+
+</head>
+<body>
+    <div id="trianglea"></div>
+    <button style="background-color: orange; " id="triangle">Click to hail the Orange Triangle</button>
+    <p id="hail">Hailed the orange triangle 0 times.</p>
+    <p>All hail the orange triangle</p>
+    <script>
+        hail = document.querySelector("#hail")
+        triangle = document.querySelector("#triangle")
+        hail_count = 0
+
+        triangle.addEventListener("click", () => {
+            hail_count += 1
+            hail.textContent = `Hailed the orange triangle ${hail_count} times.`
+        })
+    </script>
+</body>
+</html>
